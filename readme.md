@@ -33,7 +33,14 @@ Este projeto resolve o problema de higienização criando um fluxo automatizado 
 
 ## 🚀 Como Utilizar
 
-1. O projeto é acionado atráves da na Ribbon Tratamento, onde cada macro está vinculada a um botão de controle
+1. O projeto é acionado atráves da Ribbon Tratamento, onde cada macro está vinculada a um botão de controle.
 2. O usuário inicia atualizando a base de dados principal (CSV).
-3. Os dados brutos extraídos do catálogo IDEA são colados na aba "EXTRAÇÃO SIMILARIDADE".
+3. Os dados brutos extraídos do catálogo IDEA são colados na aba "EXTRAÇÃO SIMILARIDADE" (Sem Nenhum Cabeçalho).
 4. O usuário segue o fluxo lógico dos botões na interface.
+
+## 🤝 Créditos e Agradecimentos
+
+Este projeto foi desenvolvido com o auxílio e insights valiosos de profissionais que ajudaram a lapidar a regra de negócio e a estrutura do código:
+
+* **[Gabriel Tavares]** - *Apoio principal na estruturação dos testes lógicos e regras de negócio* - [Conecte-se no LinkedIn](https://www.linkedin.com/in/link-da-pessoa/)
+* **[Luis Nunes]** - *Desenvolvedor do código VBA e idealizador do projeto*
